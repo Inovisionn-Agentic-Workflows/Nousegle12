@@ -445,7 +445,7 @@ const TRANSLATIONS = {
     quienes_filo_2_title: 'Ingredientes de temporada',
     quienes_filo_2_body:  'Cocinamos con lo que el mercado nos ofrece cada día. Fresco, local y lleno de sabor mediterráneo.',
     quienes_filo_3_title: 'Un lugar para todos',
-    quienes_filo_3_body:  'Familias, parejas, grupos de amigos — en Nou Segle 12 todo el mundo encuentra su sitio en la terraza.',
+    quienes_filo_3_body:  'Familias, parejas, grupos de amigos — en Nou Segle 12 todo el mundo encuentra su sitio.',
     quienes_cta_label:    'Plaça de l\'Orient 1 · Capdepera',
     quienes_cta_txt:      '¿Os esperamos esta semana?',
 
@@ -954,7 +954,7 @@ const TRANSLATIONS = {
     quienes_filo_2_title: 'Saisonale Zutaten',
     quienes_filo_2_body:  'Wir kochen mit dem, was der Markt uns jeden Tag bietet. Frisch, regional und voller mediterraner Aromen.',
     quienes_filo_3_title: 'Ein Platz für alle',
-    quienes_filo_3_body:  'Familien, Paare, Freundesgruppen — im Nou Segle 12 findet jeder seinen Platz auf unserer Terrasse.',
+    quienes_filo_3_body:  'Familien, Paare, Freundesgruppen — im Nou Segle 12 findet jeder seinen Platz.',
     quienes_cta_label:    'Plaça de l\'Orient 1 · Capdepera',
     quienes_cta_txt:      'Dürfen wir Sie diese Woche begrüßen?',
 
@@ -1463,7 +1463,7 @@ const TRANSLATIONS = {
     quienes_filo_2_title: 'Seasonal ingredients',
     quienes_filo_2_body:  'We cook with what the market offers us each day. Fresh, local and full of Mediterranean flavour.',
     quienes_filo_3_title: 'A place for everyone',
-    quienes_filo_3_body:  'Families, couples, groups of friends — at Nou Segle 12 everyone finds their spot on our terrace.',
+    quienes_filo_3_body:  'Families, couples, groups of friends — at Nou Segle 12 everyone finds their spot.',
     quienes_cta_label:    'Plaça de l\'Orient 1 · Capdepera',
     quienes_cta_txt:      'Shall we expect you this week?',
 
@@ -1972,7 +1972,7 @@ const TRANSLATIONS = {
     quienes_filo_2_title: 'Ingrédients de saison',
     quienes_filo_2_body:  'Nous cuisinons avec ce que le marché nous offre chaque jour. Frais, local et plein de saveurs méditerranéennes.',
     quienes_filo_3_title: 'Un lieu pour tous',
-    quienes_filo_3_body:  'Familles, couples, groupes d\'amis — au Nou Segle 12, chacun trouve sa place sur notre terrasse.',
+    quienes_filo_3_body:  'Familles, couples, groupes d\'amis — au Nou Segle 12, chacun trouve sa place.',
     quienes_cta_label:    'Plaça de l\'Orient 1 · Capdepera',
     quienes_cta_txt:      'On vous attend cette semaine ?',
 
